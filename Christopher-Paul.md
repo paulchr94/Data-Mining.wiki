@@ -4,4 +4,7 @@ Read through course information, watched required videos, read through project p
 
 This certifies that I have completed the assigned github reading / exercises.
 
-# Total 8.5 hours
+### 1/24/21 (0.5 hours)
+Read through the syllabus and course information again around the Prospectus and meeting times.
+
+# Total 9 hours
