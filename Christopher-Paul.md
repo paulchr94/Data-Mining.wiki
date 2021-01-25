@@ -7,4 +7,7 @@ This certifies that I have completed the assigned github reading / exercises.
 ### 1/24/21 (0.5 hours)
 Read through the syllabus and course information again around the Prospectus and meeting times.
 
-# Total 9 hours
+### 1/25/21 (1 hour)
+First client meeting.
+
+# Total 10 hours
