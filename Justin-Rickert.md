@@ -1,3 +1,5 @@
+## Total Hours: 12
+
 ### 01/20/2021 (0.5 hour):
 emailed sponsor and set meeting date for Mon Jan 25, from 3pm to 4pm
 
